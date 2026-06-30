@@ -1,0 +1,21 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #cfeeea;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+#titulo {
+    margin-bottom: 40px;
+}
+
+canvas {
+    display: block;
+    border: 2px solid #333;
+    background: #f0f0f0;
+}
+
